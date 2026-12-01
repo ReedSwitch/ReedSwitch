@@ -10,7 +10,6 @@
   <img src="https://img.shields.io/badge/IoT_%26_Telemetry-0F766E?style=for-the-badge" alt="IoT and Telemetry" />
   <img src="https://img.shields.io/badge/Healthcare_Technology-7C3AED?style=for-the-badge" alt="Healthcare Technology" />
 </p>
-
 <p>
   <a href="https://biogeneses.com.br">
     <img src="https://img.shields.io/badge/Biog%C3%AAneses_Technology-Visit_our_website-0F766E?style=for-the-badge" alt="Visit Biogêneses Technology" />
