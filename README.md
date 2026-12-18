@@ -1,7 +1,6 @@
 <div align="center">
 <h1>Hi, I'm Daniel Wagner 👋</h1>
 <h3>Mechanical & Electrical Engineer · Clinical Engineering Specialist</h3>
-
 <p><strong>Embedded systems. Connected products. Engineering from hardware to software.</strong></p>
 <p>
   <img src="https://img.shields.io/badge/Hardware_Design-0F172A?style=for-the-badge" alt="Hardware Design" />
