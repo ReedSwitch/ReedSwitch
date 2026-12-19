@@ -13,9 +13,7 @@
     <img src="https://img.shields.io/badge/Biog%C3%AAneses_Technology-Visit_our_website-0F766E?style=for-the-badge" alt="Visit Biogêneses Technology" />
   </a>
 </p>
-
 <br />
-
 <strong>I design the electronics, write the firmware, connect the devices,<br />and build the software that turns measurements into action.</strong>
 
 </div>
