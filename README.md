@@ -15,7 +15,6 @@
 </p>
 <br />
 <strong>I design the electronics, write the firmware, connect the devices,<br />and build the software that turns measurements into action.</strong>
-
 </div>
 
 ---
