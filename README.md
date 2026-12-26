@@ -17,7 +17,6 @@
 <strong>I design the electronics, write the firmware, connect the devices,<br />and build the software that turns measurements into action.</strong>
 </div>
 ---
-
 ## 🧭 About me
 
 I am a **Mechanical Engineer**, **Electrical Engineer**, and **Clinical Engineering Specialist**, as well as a **co-owner of Biogêneses Technology**.
